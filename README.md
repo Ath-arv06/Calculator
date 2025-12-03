@@ -1,2 +1,2 @@
 # Calculator
-A simple calculator made in C language.
+A simple calculator made in C++ language.
